@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Invite Code — 48-Hour Countdown &amp; Redemption Helper</title>
+<meta name="description" content="Muse invite code not working? Check your 48-hour redemption window, copy a working invite code, and see exactly where to redeem it in Settings.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;line-height:1.6;color:#111}
+h1{font-size:26px;line-height:1.3}
+.code{font-size:34px;font-weight:800;letter-spacing:4px;background:#f4f4f5;border:2px dashed #999;border-radius:12px;padding:16px;text-align:center;margin:16px 0}
+button{font-size:16px;padding:10px 22px;border-radius:10px;border:0;background:#111;color:#fff;cursor:pointer}
+input{font-size:16px;padding:8px;border-radius:8px;border:1px solid #bbb}
+#result{font-size:20px;font-weight:700;margin-top:12px}
+.small{color:#555;font-size:14px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:left}
+</style>
+</head>
+<body>
+<h1>Muse invite code: the 48-hour rule nobody warns you about</h1>
+<p>Every Muse invite redemption gives <strong>both sides 1 billion tokens</strong> — but only if the new user redeems a code in <strong>Settings within 48 hours of joining</strong>. Miss the window and the code is just a souvenir. That is why so many people search “invite code not working” on day three.</p>
+<div class="code" id="code">LWM7AI</div>
+<p style="text-align:center"><button onclick="navigator.clipboard.writeText('LWM7AI');this.textContent='Copied!'">Copy code</button></p>
+<p style="text-align:center">Join at <a href="https://muse.ai/join">muse.ai/join</a>, then redeem <strong>LWM7AI</strong> in Settings right away. <span class="small">(8 of 30 spots redeemed as of Dec 16, 2026 — updated as it fills.)</span></p>
+<h2>Check your window</h2>
+<p>When did you create your Muse account?</p>
+<p><input type="datetime-local" id="joined"> <button onclick="check()">Check</button></p>
+<div id="result"></div>
+<h2>“Not working” — which one is it?</h2>
+<table>
+<tr><th>What you see</th><th>What it usually means</th></tr>
+<tr><td>Code rejected / expired</td><td>More than 48 hours since you joined. The window is gone; a new code will not fix it.</td></tr>
+<tr><td>No redeem option in Settings</td><td>You may have already redeemed a code, or the window closed.</td></tr>
+<tr><td>Someone wants money for a code</td><td>Scam. Codes are free — never buy one.</td></tr>
+<tr><td>Code accepted, no tokens</td><td>Give it a little time, then check your additional-token balance.</td></tr>
+</table>
+<p class="small">Disclosure: LWM7AI is my code — if you redeem it, we each get 1B tokens. No cost to you either way. 邀請碼 48 小時內兌換，雙方各得 10 億 token；招待コードは登録後48時間以内に設定から入力すると双方に10億トークン。</p>
+<script>
+function check(){
+  var v=document.getElementById('joined').value;
+  var r=document.getElementById('result');
+  if(!v){r.textContent='Pick the date and time you joined first.';return;}
+  var deadline=new Date(v).getTime()+48*3600*1000;
+  var left=deadline-Date.now();
+  if(left<=0){r.textContent='Window closed — the 48 hours are up.';return;}
+  var h=Math.floor(left/3600000), m=Math.floor(left%3600000/60000);
+  r.textContent='You have '+h+'h '+m+'m left. Redeem now, not later.';
+}
+</script>
+</body>
+</html>
