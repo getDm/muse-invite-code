@@ -1,6 +1,8 @@
 # Muse Invite Code — LWM7AI (1 Billion Free Tokens)
 
-Sharing my own Muse invite code, free to use: **LWM7AI** (30 spots)
+48-hour countdown checker: https://getdm.github.io/muse-invite-code/
+
+Sharing my own Muse invite code, free to use: **LWM7AI** (8/30 redeemed, 22 spots left)
 
 Meta's Muse is a personal AI agent that can browse the web, run scheduled tasks, and build documents, spreadsheets and small web apps for you.
 
@@ -14,6 +16,6 @@ Meta's Muse is a personal AI agent that can browse the web, run scheduled tasks,
 
 We both get **1 billion Muse tokens**, subject to the terms on the redemption screen. Save the code before you register — the redeem option disappears after 48 hours. Never pay anyone for a code.
 
-中文：Muse 邀请码 **LWM7AI**，还有 30 个名额。注册后 48 小时内在设置里兑换，双方各得 10 亿 token，免费分享，用成功欢迎留言。
+中文：Muse 邀请码 **LWM7AI**，已兑换 8/30，还有 22 个名额。注册后 48 小时内在设置里兑换，双方各得 10 亿 token，免费分享，用成功欢迎留言。
 
-繁體中文：Muse 邀請碼 **LWM7AI**，共 30 個名額。註冊後 48 小時內到「設定 > 兌換邀請代碼」輸入，雙方各得 10 億 token。
+繁體中文：Muse 邀請碼 **LWM7AI**，已兌換 8/30，還有 22 個名額。註冊後 48 小時內到「設定 > 兌換邀請代碼」輸入，雙方各得 10 億 token。
